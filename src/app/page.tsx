@@ -1,65 +1,113 @@
-import Image from "next/image";
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="min-h-screen flex flex-col bg-gray-50">
+      {/* Navbar */}
+      <nav className="bg-blue-700 text-white px-8 py-4 flex justify-between items-center shadow-md">
+        <h1 className="text-2xl font-bold">AI College Asset & Store System</h1>
+        <ul className="flex gap-6 font-medium">
+          <li className="hover:text-gray-200 cursor-pointer">Home</li>
+          <li className="hover:text-gray-200 cursor-pointer">Assets</li>
+          <li className="hover:text-gray-200 cursor-pointer">Store</li>
+          <li className="hover:text-gray-200 cursor-pointer">Dashboard</li>
+        </ul>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="flex flex-col md:flex-row items-center justify-between px-10 py-16 bg-white">
+        <div className="md:w-1/2 space-y-6">
+          <h2 className="text-4xl font-bold text-gray-800">
+            AI Powered Property & Store Management for Colleges
+          </h2>
+          <p className="text-gray-600 text-lg">
+            Manage college assets, furniture, lab equipment, and departmental
+            store inventory with the power of Artificial Intelligence and
+            automation.
+          </p>
+          <button className="bg-blue-700 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-800">
+            Get Started
+          </button>
+        </div>
+        <img
+          src="/dashboard.png"
+          alt="Assets"
+          className="md:w-1/2 rounded-lg shadow-lg mt-10 md:mt-0"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+      </section>
+
+      {/* Features Section */}
+      <section className="px-10 py-16">
+        <h3 className="text-3xl font-bold text-center mb-12 text-gray-800">
+          System Features
+        </h3>
+
+        <div className="grid md:grid-cols-3 gap-10">
+          {/* Card 1 */}
+          <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <img
+              src="/inventory.png"
+              alt="Store"
+              className="h-40 w-full object-cover rounded-md mb-4"
+            />
+            <h4 className="text-xl font-semibold mb-2">Smart Store Inventory</h4>
+            <p className="text-gray-600">
+              AI detects low stock, predicts demand, and manages inventory of
+              books, uniforms, and lab items.
+            </p>
+          </div>
+
+          {/* Card 2 */}
+          <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <img
+              src="/assets.png"
+              alt="Dashboard"
+              className="h-40 w-full object-cover rounded-md mb-4"
+            />
+            <h4 className="text-xl font-semibold mb-2">Asset Tracking</h4>
+            <p className="text-gray-600">
+              Track chairs, tables, computers, projectors, and all college
+              property with maintenance alerts.
+            </p>
+          </div>
+
+          {/* Card 3 */}
+          <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <img
+              src="/dashboard.png"
+              alt="AI"
+              className="h-40 w-full object-cover rounded-md mb-4"
+            />
+            <h4 className="text-xl font-semibold mb-2">AI Insights</h4>
+            <p className="text-gray-600">
+              AI analyzes usage trends and suggests purchase and maintenance
+              actions automatically.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="bg-blue-50 px-10 py-16 text-center">
+        <h3 className="text-3xl font-bold mb-6 text-gray-800">
+          Why This System?
+        </h3>
+        <p className="text-gray-700 max-w-3xl mx-auto text-lg">
+          This AI-powered system helps colleges efficiently manage their assets
+          and departmental stores. It reduces manual work, prevents losses, and
+          improves planning through automation and smart insights.
+        </p>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-blue-700 text-white mt-auto px-10 py-8">
+        <div className="text-center space-y-2">
+          <h4 className="text-xl font-semibold">College Asset & Store System</h4>
+          <p>Address: Uswa College, Bhowana, District Chiniot, Pakistan</p>
+          <p>Email: info@collegeassetsystem.com | Phone: +92 300 1234567</p>
+          <p className="text-sm mt-4">
+            © 2026 AI Automation Project. All rights reserved.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </footer>
     </div>
   );
 }
